@@ -1,0 +1,7 @@
+{
+  "KIRC": {"KPVG":"outputs/KIRC/KPVG/oof_predictions.csv","MoHD":"outputs/KIRC/MoHD/oof_predictions.csv","CGDF":"outputs/KIRC/CGDF/oof_predictions.csv","HiBioSAF":"outputs/KIRC/full/oof_predictions.csv"},
+  "KIRP": {"KPVG":"outputs/KIRP/KPVG/oof_predictions.csv","MoHD":"outputs/KIRP/MoHD/oof_predictions.csv","CGDF":"outputs/KIRP/CGDF/oof_predictions.csv","HiBioSAF":"outputs/KIRP/full/oof_predictions.csv"},
+  "LUAD": {"KPVG":"outputs/LUAD/KPVG/oof_predictions.csv","MoHD":"outputs/LUAD/MoHD/oof_predictions.csv","CGDF":"outputs/LUAD/CGDF/oof_predictions.csv","HiBioSAF":"outputs/LUAD/full/oof_predictions.csv"},
+  "LUSC": {"KPVG":"outputs/LUSC/KPVG/oof_predictions.csv","MoHD":"outputs/LUSC/MoHD/oof_predictions.csv","CGDF":"outputs/LUSC/CGDF/oof_predictions.csv","HiBioSAF":"outputs/LUSC/full/oof_predictions.csv"},
+  "BLCA": {"KPVG":"outputs/BLCA/KPVG/oof_predictions.csv","MoHD":"outputs/BLCA/MoHD/oof_predictions.csv","CGDF":"outputs/BLCA/CGDF/oof_predictions.csv","HiBioSAF":"outputs/BLCA/full/oof_predictions.csv"}
+}

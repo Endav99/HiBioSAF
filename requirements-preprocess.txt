@@ -1,0 +1,3 @@
+-e .[preprocess,knowledge,visualization]
+# Install CONCH separately after accepting its model terms:
+# pip install git+https://github.com/mahmoodlab/CONCH.git

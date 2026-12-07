@@ -1,0 +1,55 @@
+seed: 42
+cohort: BLCA
+data_root: datasets
+output_root: outputs
+pat_workbook: attribute_trees/PAT.xlsx
+gat_workbook: attribute_trees/GAT.xlsx
+prototype_dir: prototypes
+allow_example_trees: false
+model:
+  D_p: 512
+  D_t_p: 512
+  D_t_g: 768
+  D_g: 256
+  d_a: 256
+  d_p: 256
+  d_g: 256
+  D: 256
+  D_f: 256
+  omics_hidden: 64
+  gene_identity_dim: 64
+  h: 2
+  tau: 0.07
+  tau_f: 0.1
+  epsilon: 1.0e-8
+  K: 4
+  dropout: 0.25
+  genomic_encoder: gene_centric
+  variant: full
+  prompt_mode: hierarchy
+train:
+  epochs: 50
+  lr: 0.0002
+  weight_decay: 0.00001
+  accumulation: 8
+  lambda_align: 0.1
+  folds: 5
+  amp: true
+  device: auto
+  save_epochs: [1, 25, 50]
+metrics:
+  # Months; choose a clinically meaningful horizon before evaluation.
+  auc_start: 12
+  auc_end: 60
+  auc_points: 25
+transfer:
+  fraction: 0.2
+  epochs: 30
+  lr: 0.00002
+preprocess:
+  patch_size: 256
+  magnification: 20
+  tissue_fraction: 0.5
+  batch_size: 64
+  conch_checkpoint: hf_hub:MahmoodLab/conch
+  pubmedbert_model: microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext

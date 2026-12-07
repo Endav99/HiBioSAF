@@ -1,0 +1,3 @@
+# Verification report
+
+Initial CPU verification: Python + PyTorch 2.10.0 CPU, NumPy 2.3.5, pandas 2.2.3, openpyxl 3.1.5. `PYTHONPATH=src pytest -q` — 28 passed. Tests cover normalization/shape invariants of equations, pseudo-label cardinality and detachment, discrete event/censor likelihood, gradient propagation, all 13 module variants, 5 prompt variants, 5 cohort trees, shared gene identity transfer/head reset, metric sanity and a complete 5-fold CPU train/export/restore/predict test. The integration test uses temporary independent synthetic data only; no real TCGA results are produced. The frozen external encoders, API, OpenSlide and real CUDA experiments require later validation. See `test_output.txt` for test output.

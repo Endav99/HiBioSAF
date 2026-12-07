@@ -4,8 +4,6 @@
 
 PyTorch research implementation of HiBioSAF. Uses frozen CONCH image/text encoders and PubMedBERT, patient-level Gated ABMIL, gene-centric multi-omics encoding, PAT/GAT hierarchy, dynamic fine-grained semantic alignment, consensus-guided fusion and discrete-time survival prediction.
 
-本项目以 2026-12-07 上传的论文 LaTeX 中 Methods 和 Experiments 为依据。五个 TCGA 队列（KIRC、KIRP、LUAD、LUSC、BLCA）的 WSI 目录为空。PAT/GAT 工作簿为小规模结构示例，未经专家审核，不能直接用于真实实验。项目不包含真实患者数据、预训练权重、论文表格中的占位结果或已训练 checkpoint。
-
 ## Repository layout
 
 ```text
